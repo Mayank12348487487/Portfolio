@@ -1,0 +1,154 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4628 >>
+stream
+BT
+/F2 17 Tf
+1 0 0 1 42 762 Tm
+(MAYANK JOSHI) Tj
+/F2 10 Tf
+1 0 0 1 42 739.8 Tm
+(AI/ML Engineer | Data Scientist | Agentic AI and NLP) Tj
+/F1 8.5 Tf
+1 0 0 1 42 724.5999999999999 Tm
+(Delhi, India | +91 9315253811 | joshi.mayank00523@gmail.com) Tj
+/F1 8.5 Tf
+1 0 0 1 42 710.8999999999999 Tm
+(github.com/Mayank12348487487 | linkedin.com/in/mayank-joshi-97116b3b3) Tj
+/F1 5 Tf
+1 0 0 1 42 697.1999999999998 Tm
+( ) Tj
+/F2 10.5 Tf
+1 0 0 1 42 686.9999999999998 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 8.5 Tf
+1 0 0 1 42 671.2999999999997 Tm
+(Final-year B.Tech Data Science \(AI/ML\) student \(CGPA 8.7/10\) with two ML and data science internships \(FlyRankAI, Zalima\).) Tj
+/F1 8.5 Tf
+1 0 0 1 42 657.5999999999997 Tm
+(Builds agentic RAG \(LangGraph\), NLP, computer vision and ML data-pipeline systems, served via FastAPI and Docker on Render.) Tj
+/F1 5 Tf
+1 0 0 1 42 643.8999999999996 Tm
+( ) Tj
+/F2 10.5 Tf
+1 0 0 1 42 633.6999999999996 Tm
+(EDUCATION) Tj
+/F2 8.5 Tf
+1 0 0 1 42 617.9999999999995 Tm
+(B.Tech in Data Science \(AI/ML\), Maharishi University of Information Technology, Noida | CGPA: 8.7/10 | Expected 2027) Tj
+/F1 8.5 Tf
+1 0 0 1 42 604.2999999999995 Tm
+(Class XII \(CBSE\) SBV East Vinod Nagar, Delhi: 79% \(2023\) | Class X \(ICSE\), St. Antony School, Delhi: 73% \(2021\)) Tj
+/F1 5 Tf
+1 0 0 1 42 590.5999999999995 Tm
+( ) Tj
+/F2 10.5 Tf
+1 0 0 1 42 580.3999999999994 Tm
+(TECHNICAL SKILLS) Tj
+/F1 8.5 Tf
+1 0 0 1 42 564.6999999999994 Tm
+(Languages: Python, SQL, Java | Agentic AI & LLMs: LangGraph, LangChain, RAG, LLMs) Tj
+/F1 8.5 Tf
+1 0 0 1 42 550.9999999999993 Tm
+(Backend & Deployment: FastAPI, REST APIs, Docker, Git/GitHub | Frontend & Viz: React, Matplotlib, Seaborn) Tj
+/F1 8.5 Tf
+1 0 0 1 42 537.2999999999993 Tm
+(Data & DBs: Pandas, NumPy, Data Preprocessing, Feature Engineering, EDA, MongoDB) Tj
+/F1 8.5 Tf
+1 0 0 1 42 523.5999999999992 Tm
+(ML & DL: Scikit-learn, XGBoost, TensorFlow, CNNs, Transfer Learning, SMOTE, YOLOv8, OpenCV) Tj
+/F1 5 Tf
+1 0 0 1 42 509.89999999999924 Tm
+( ) Tj
+/F2 10.5 Tf
+1 0 0 1 42 499.69999999999925 Tm
+(EXPERIENCE) Tj
+/F2 9 Tf
+1 0 0 1 42 483.99999999999926 Tm
+(ML Intern, FlyRankAI \(Jul 2026 - Oct 2026\)) Tj
+/F1 8.2 Tf
+1 0 0 1 42 469.7999999999993 Tm
+(- Built end-to-end ML data pipeline for search ranking & content discoverability \(preprocessing, feature engineering, modeling\).) Tj
+/F1 8.2 Tf
+1 0 0 1 42 456.3999999999993 Tm
+(- Trained Logistic Regression, Decision Tree & Random Forest classifiers in Python on ~30K anonymized pages.) Tj
+/F1 8.2 Tf
+1 0 0 1 42 442.9999999999993 Tm
+(- Improved Precision@50 from 0.24 to 0.74 \(~3x\) over baseline using a client-holdout evaluation strategy.) Tj
+/F2 9 Tf
+1 0 0 1 42 429.59999999999934 Tm
+(Data Scientist Intern, Zalima \(Aug 2026 - Oct 2026\)) Tj
+/F1 8.2 Tf
+1 0 0 1 42 415.39999999999935 Tm
+(- Built NLP contract-intelligence platform \(FastAPI\) ingesting PDF/DOCX/scans, extracting entities across 41 CUAD categories.) Tj
+/F1 8.2 Tf
+1 0 0 1 42 401.9999999999994 Tm
+(- Designed 0-100 risk-scoring engine, TF-IDF clause search with cited Q&A & redline comparison; 40 pytest tests, Dockerized.) Tj
+/F1 8.2 Tf
+1 0 0 1 42 388.5999999999994 Tm
+(- Built real-time defect detector \(YOLOv8, ONNX Runtime\): ~8.1 ms GPU latency, 71.0% mAP@50 across 6 classes.) Tj
+/F1 8.2 Tf
+1 0 0 1 42 375.1999999999994 Tm
+(- Added FastAPI REST/WebSocket APIs for PLC signaling, Prometheus monitoring and Docker Compose orchestration.) Tj
+/F1 5 Tf
+1 0 0 1 42 361.79999999999944 Tm
+( ) Tj
+/F2 10.5 Tf
+1 0 0 1 42 351.59999999999945 Tm
+(PROJECTS) Tj
+/F2 8.8 Tf
+1 0 0 1 42 335.89999999999947 Tm
+(CRAG-Based Document Q&A System \(LangGraph, LangChain, RAG, FAISS, ChromaDB, MongoDB, FastAPI, React\)) Tj
+/F1 8.2 Tf
+1 0 0 1 42 321.89999999999947 Tm
+(- Corrective RAG workflow with conditional routing, semantic chunk scoring, automated web fallback, deployed on Render.) Tj
+/F2 8.8 Tf
+1 0 0 1 42 308.4999999999995 Tm
+(Financial Fraud Detection System \(FastAPI, React \(Vite\), Scikit-learn, XGBoost, Python, Render\)) Tj
+/F1 8.2 Tf
+1 0 0 1 42 294.4999999999995 Tm
+(- Full-stack fraud scoring API with balance_error & amount_log; SMOTE lifted recall from 62% to 89% \(94% ROC-AUC\).) Tj
+/F1 5 Tf
+1 0 0 1 42 281.0999999999995 Tm
+( ) Tj
+/F2 10.5 Tf
+1 0 0 1 42 270.8999999999995 Tm
+(CERTIFICATIONS AND ACHIEVEMENTS) Tj
+/F1 8.2 Tf
+1 0 0 1 42 255.19999999999953 Tm
+(- GenAI Powered Data Analytics Job Simulation, Tata \(via Forage\), Jul 2026: EDA, risk profiling, AI delinquency prediction.) Tj
+/F1 8.2 Tf
+1 0 0 1 42 241.79999999999953 Tm
+(- Built AgriVision, a CNN-based crop disease detection and yield prediction platform, for Smart India Hackathon \(SIH\) 2024.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004930 00000 n 
+0000005000 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5075
+%%EOF
