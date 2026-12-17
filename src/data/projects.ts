@@ -23,6 +23,8 @@ export interface ProjectItem {
   approach: string;
   architecture: ArchitectureStage[];
   outcomes: ProjectOutcome[];
+  liveDemoUrl?: string;
+  liveSlug?: string;
   githubUrl: string;
   repoSlug: string;
   visualType: ProjectVisualType;
@@ -96,6 +98,8 @@ export const projectsData: ProjectItem[] = [
       { label: "LLM Engine", value: "MetaLLAMA + LangGraph" },
       { label: "Stack", value: "FastAPI + React (Vite)" },
     ],
+    liveDemoUrl: "https://crag-system-pdf.onrender.com",
+    liveSlug: "crag-system-pdf.onrender.com",
     githubUrl: "https://github.com/Mayank12348487487/CRAG_SYSTEM",
     repoSlug: "github.com/Mayank12348487487/CRAG_SYSTEM",
     visualType: "crag",
@@ -312,6 +316,8 @@ export const projectsData: ProjectItem[] = [
       { label: "Feature Vector", value: "12 Features (Server)" },
       { label: "Decision Gate", value: "10% Threshold" },
     ],
+    liveDemoUrl: "https://onlinefruaddetection.onrender.com",
+    liveSlug: "onlinefruaddetection.onrender.com",
     githubUrl:
       "https://github.com/Mayank12348487487/Fraud_Detection_SuperVisedLearning",
     repoSlug:

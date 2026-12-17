@@ -53,27 +53,27 @@ export function Projects() {
       <div className="mt-14 grid grid-cols-1 items-center gap-10 border-b border-[var(--line)] pb-16 lg:grid-cols-[1.08fr_0.92fr] lg:gap-14">
         <div className="relative">
           <a
-            href={project1.githubUrl}
+            href={project1.liveDemoUrl ?? project1.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Open ${project1.title} GitHub repository`}
+            aria-label={`Open ${project1.title} live application`}
             className="block"
           >
             <ArtworkReveal>
               <ProjectVisual
                 type={project1.visualType}
-                domainLabel={project1.repoSlug}
+                domainLabel={project1.liveSlug ?? project1.repoSlug}
                 footerLabel="AGENTIC AI · CORRECTIVE RAG + MONGODB"
-                badgeText="GITHUB REPO"
+                badgeText="LIVE DEMO"
                 featured
               />
             </ArtworkReveal>
           </a>
           <a
-            href={project1.githubUrl}
+            href={project1.liveDemoUrl ?? project1.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Open ${project1.title} on GitHub`}
+            aria-label={`Open ${project1.title} live application`}
             className="absolute right-5 bottom-12 z-20 flex h-12 w-12 items-center justify-center rounded-full bg-[#f1eee8] text-[#030303] shadow-lg transition-transform duration-200 hover:scale-105 hover:bg-[#ff8c59]"
           >
             <ArrowRight className="h-4 w-4" />
@@ -95,6 +95,16 @@ export function Projects() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-7">
+            <a
+              href={project1.liveDemoUrl ?? project1.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-link group"
+            >
+              <SignalText text="Live demo" />
+              <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
+
             <a
               href={project1.githubUrl}
               target="_blank"
@@ -219,6 +229,16 @@ export function Projects() {
 
           <div className="mt-7 flex flex-wrap items-center gap-7">
             <a
+              href={project4.liveDemoUrl ?? project4.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-link group"
+            >
+              <SignalText text="Live demo" />
+              <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
+
+            <a
               href={project4.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -241,27 +261,27 @@ export function Projects() {
 
         <div className="relative order-1 lg:order-2">
           <a
-            href={project4.githubUrl}
+            href={project4.liveDemoUrl ?? project4.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Open ${project4.title} GitHub repository`}
+            aria-label={`Open ${project4.title} live application`}
             className="block"
           >
             <ArtworkReveal>
               <ProjectVisual
                 type={project4.visualType}
-                domainLabel={project4.repoSlug}
+                domainLabel={project4.liveSlug ?? project4.repoSlug}
                 footerLabel="SUPERVISED ML · 12 FEATURES · 10% THRESHOLD"
-                badgeText="FASTAPI + VITE"
+                badgeText="LIVE DEMO"
                 featured
               />
             </ArtworkReveal>
           </a>
           <a
-            href={project4.githubUrl}
+            href={project4.liveDemoUrl ?? project4.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Open ${project4.title} on GitHub`}
+            aria-label={`Open ${project4.title} live application`}
             className="absolute right-5 bottom-12 z-20 flex h-12 w-12 items-center justify-center rounded-full bg-[#f1eee8] text-[#030303] shadow-lg transition-transform duration-200 hover:scale-105 hover:bg-[#ff8c59]"
           >
             <ArrowUpRight className="h-4 w-4" />
@@ -370,7 +390,7 @@ export function Projects() {
           </span>
           <div className="flex flex-wrap gap-6 sm:gap-8">
             <a
-              href={project1.githubUrl}
+              href={project1.liveDemoUrl ?? project1.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="text-link"
@@ -397,7 +417,7 @@ export function Projects() {
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
             <a
-              href={project4.githubUrl}
+              href={project4.liveDemoUrl ?? project4.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="text-link"

@@ -79,7 +79,7 @@ export function ProjectCaseStudy({ project, onClose }: ProjectCaseStudyProps) {
               <div className="lg:col-span-7">
                 <ProjectVisual
                   type={project.visualType}
-                  domainLabel={project.repoSlug}
+                  domainLabel={project.liveSlug ?? project.repoSlug}
                   footerLabel={project.category}
                 />
               </div>
@@ -182,17 +182,30 @@ export function ProjectCaseStudy({ project, onClose }: ProjectCaseStudyProps) {
               </div>
             </div>
 
-            {/* Footer Link (GitHub Repository Only) */}
+            {/* Footer Links */}
             <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--line)] pt-6">
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="pill-link"
-              >
-                <span>View GitHub repository</span>
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
+              <div className="flex flex-wrap items-center gap-4">
+                {project.liveDemoUrl && (
+                  <a
+                    href={project.liveDemoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pill-link"
+                  >
+                    <span>Open live application</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                )}
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={project.liveDemoUrl ? "text-link" : "pill-link"}
+                >
+                  <span>View GitHub repository</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </div>
 
               <button
                 type="button"
